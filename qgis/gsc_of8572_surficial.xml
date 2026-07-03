@@ -1,0 +1,975 @@
+<!DOCTYPE qgis_style>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="fill" name="GSC H - Anthropogenic deposits: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="193,139,138,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Owb - Organic deposits: bog" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="189,190,193,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ows - Organic deposits: salt marsh" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="148,149,153,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Owf - Organic deposits: fen" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="231,231,232,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ob - Organic deposits: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="142,129,140,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC O - Organic deposits: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="210,211,213,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC El - Eolian sediments: loess" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="226,211,147,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ai - Alluvial sediments: intertidal or estuarine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,234,149,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC At - Alluvial sediments: terraced" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,242,42,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC A - Alluvial sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,250,194,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ln - Lacustrine sediments: littoral and nearshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="174,185,223,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Lo - Lacustrine sediments: offshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="89,120,186,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Lv - Lacustrine sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="199,205,232,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mi - Marine sediments: intertidal" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="200,234,241,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mb - Marine sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="111,208,246,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC M - Marine sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="170,225,250,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMi - Glaciomarine sediments: intertidal" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="199,225,245,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMn - Glaciomarine sediments: littoral and nearshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="172,211,240,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMo - Glaciomarine sediments: offshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="0,151,217,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMf - Glaciomarine sediments: submarine outwash-fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="82,142,178,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMm - Glaciomarine sediments: submarine moraine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="45,166,222,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLn - Glaciolacustrine sediments: littoral and nearshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="213,200,218,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLf - Glaciolacustrine sediments: subaqueous outwash-fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="164,134,173,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLm - Glaciolacustrine sediments: subaqueous moraine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="140,99,149,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLh - Glaciolacustrine sediments: hummocky" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="188,140,191,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLb - Glaciolacustrine sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="172,104,149,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFh - Glaciofluvial sediments: hummocky" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="249,173,129,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFc - Glaciofluvial sediments: ice-contact" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="247,145,90,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFk - Glaciofluvial sediments: kame terrace" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="244,116,52,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFr - Glaciofluvial sediments: esker" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="247,144,52,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFv - Glaciofluvial sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="254,215,178,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFb - Glaciofluvial sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,209,103,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GF - Glaciofluvial sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="254,207,140,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tg - Glacial sediments: rock-glacierized moraine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="157,206,119,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFf1 - Glaciofluvial sediments: outwash-fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="252,190,135,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ts1 - Glacial sediments: streamlined till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="128,198,121,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tx - Glacial sediments: weathered till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="141,124,98,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tv - Glacial sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="185,219,157,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tb - Glacial sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="133,197,83,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC T - Glacial sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="200,221,189,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tp1 - Glacial sediments: till plain" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="40,120,79,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Wv1 - Weathered bedrock or regolith: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="219,145,139,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC R - Bedrock: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="246,152,158,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC R3 - Bedrock: metamorphic" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="250,191,190,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC R2 - Bedrock: igneous" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="242,113,128,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC R1 - Bedrock: sedimentary" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="252,211,201,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC W1 - Weathered bedrock or regolith: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="206,108,108,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Vpy - Volcanic deposits: pyroclastic sediments" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="192,140,156,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC W - Weathered bedrock or regolith: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="206,108,108,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Wb1 - Weathered bedrock or regolith: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="218,64,52,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Wb - Weathered bedrock or regolith: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="218,64,52,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tb1 - Glacial sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="133,197,83,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tv1 - Glacial sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="185,219,157,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tx1 - Glacial sediments: weathered till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="141,124,98,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tr1 - Glacial sediments: ridged till, moraine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="162,212,157,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC U - Undifferentiated deposits: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="216,198,192,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC V - Volcanic deposits: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="174,104,130,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tm1 - Glacial sediments: moraine complex" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="132,187,118,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Th1 - Glacial sediments: hummocky till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="163,202,153,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Wv - Weathered bedrock or regolith: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="219,145,139,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tp - Glacial sediments: till plain" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="40,120,79,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ts - Glacial sediments: streamlined till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="128,198,121,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tr - Glacial sediments: ridged till, moraine" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="162,212,157,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Tm - Glacial sediments: moraine complex" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="132,187,118,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Th - Glacial sediments: hummocky till" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="163,202,153,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFf - Glaciofluvial sediments: outwash-fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="252,190,135,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFt - Glaciofluvial sediments: terraced" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="253,189,99,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GFp - Glaciofluvial sediments: outwash plain" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="254,200,48,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GL - Glaciolacustrine sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="213,181,201,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLv - Glaciolacustrine sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="225,203,218,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLo - Glaciolacustrine sediments: offshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="169,103,170,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLd - Glaciolacustrine sediments: deltaic" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="197,176,201,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GLr - Glaciolacustrine sediments: beach" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="191,140,173,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GM - Glaciomarine sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="119,187,231,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMb - Glaciomarine sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="125,186,209,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMd - Glaciomarine sediments: deltaic" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="130,167,196,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMv - Glaciomarine sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="175,210,225,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC GMr - Glaciomarine sediments: beach" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="59,165,193,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mv - Marine sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="199,235,252,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mo - Marine sediments: offshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="0,179,240,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mn - Marine sediments: littoral and nearshore" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="173,224,234,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Md - Marine sediments: deltaic" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="22,192,243,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mr - Marine sediments: beach" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="27,190,210,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Mt - Marine sediments: terraced" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="117,206,223,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC L - Lacustrine sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="175,172,213,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Lb - Lacustrine sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="132,147,202,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ld - Lacustrine sediments: deltaic" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="136,130,189,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Lr - Lacustrine sediments: beach" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="199,197,226,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ab - Alluvial sediments: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,245,108,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Av - Alluvial sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,248,212,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Af - Alluvial sediments: fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,229,107,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ap - Alluvial sediments: floodplain" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="255,247,153,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC C - Colluvial and Mass-wasting deposits: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="240,207,192,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cb - Colluvial and Mass-wasting deposits: blanket" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="194,139,123,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cv - Colluvial and Mass-wasting deposits: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="227,202,192,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cz1 - Colluvial and Mass-wasting deposits: landslide" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="220,145,122,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cz5 - Cz1 - avalanche, Cz2 - mud flow, Cz3 - retrogressive thaw flow, Cz4 - rotational landslide," alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="220,145,122,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cg - Colluvial and Mass-wasting deposits: rock-glacier " alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="200,110,59,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cz - Colluvial and Mass-wasting deposits: landslide" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="220,145,122,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ca1 - Colluvial and Mass-wasting deposits: apron or talus scree" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="176,104,89,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ca - Colluvial and Mass-wasting deposits: apron or talus scree" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="176,104,89,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Cf - Colluvial and Mass-wasting deposits: fan" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="175,130,96,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC E - Eolian sediments: undifferentiated" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="214,195,107,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ev - Eolian sediments: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="242,236,208,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Er - Eolian sediments: dunes" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="206,184,65,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Ov - Organic deposits: veneer" alpha="1">
+      <layer class="SimpleFill">
+        <Option type="Map">
+          <Option name="color" type="QString" value="181,171,179,255"/>
+          <Option name="style" type="QString" value="solid"/>
+          <Option name="outline_style" type="QString" value="no"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC I - Glacier Ice or Snowpack: Glacier-icefield-icecap" alpha="1">
+      <layer class="SVGFill">
+        <Option type="Map">
+          <Option name="svgFile" type="QString" value="svg/surficial/I.svg"/>
+          <Option name="patternWidth" type="QString" value="10"/>
+        </Option>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="GSC Isn - Glacier Ice or Snowpack: snowpacks" alpha="1">
+      <layer class="SVGFill">
+        <Option type="Map">
+          <Option name="svgFile" type="QString" value="svg/surficial/Isn.svg"/>
+          <Option name="patternWidth" type="QString" value="10"/>
+        </Option>
+      </layer>
+    </symbol>
+  </symbols>
+</qgis_style>

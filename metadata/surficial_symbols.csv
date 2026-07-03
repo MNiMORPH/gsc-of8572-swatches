@@ -1,0 +1,109 @@
+code,ref,category,description,color,patterned,variant_of,variant_note,has_swatch
+H,3.01.14.715,Anthropogenic,Anthropogenic deposits: undifferentiated,#c18b8a,False,,,True
+Owb,3.01.02.013,Organic,Organic deposits: bog,#bdbec1,False,,,True
+Ows,3.01.02.015,Organic,Organic deposits: salt marsh,#949599,False,,,True
+Owf,3.01.02.011,Organic,Organic deposits: fen,#e7e7e8,False,,,True
+Ob,3.01.02.025,Organic,Organic deposits: blanket,#8e818c,False,,,True
+O,3.01.02.012,Organic,Organic deposits: undifferentiated,#d2d3d5,False,,,True
+El,3.01.03.295,Eolian,Eolian sediments: loess,#e2d393,False,,,True
+Ai,3.01.04.255,Alluvial,Alluvial sediments: intertidal or estuarine,#ffea95,False,,,True
+At,3.01.04.269,Alluvial,Alluvial sediments: terraced,#fff22a,False,,,True
+A,3.01.04.263,Alluvial,Alluvial sediments: undifferentiated,#fffac2,False,,,True
+Ln,3.01.05.573,Lacustrine,Lacustrine sediments: littoral and nearshore,#aeb9df,False,,,True
+Lo,3.01.05.577,Lacustrine,Lacustrine sediments: offshore,#5978ba,False,,,True
+Lv,3.01.05.572,Lacustrine,Lacustrine sediments: veneer,#c7cde8,False,,,True
+Mi,3.01.06.492,Marine,Marine sediments: intertidal,#c8eaf1,False,,,True
+Mb,3.01.06.505,Marine,Marine sediments: blanket,#6fd0f6,False,,,True
+M,3.01.06.503,Marine,Marine sediments: undifferentiated,#aae1fa,False,,,True
+GMi,3.01.09.512,Glaciomarine,Glaciomarine sediments: intertidal,#c7e1f5,False,,,True
+GMn,3.01.09.513,Glaciomarine,Glaciomarine sediments: littoral and nearshore,#acd3f0,False,,,True
+GMo,3.01.09.519,Glaciomarine,Glaciomarine sediments: offshore,#0097d9,False,,,True
+GMf,3.01.09.527,Glaciomarine,Glaciomarine sediments: submarine outwash-fan,#528eb2,False,,,True
+GMm,3.01.09.517,Glaciomarine,Glaciomarine sediments: submarine moraine,#2da6de,False,,,True
+GLn,3.01.08.612,Glaciolacustrine,Glaciolacustrine sediments: littoral and nearshore,#d5c8da,False,,,True
+GLf,3.01.08.615,Glaciolacustrine,Glaciolacustrine sediments: subaqueous outwash-fan,#a486ad,False,,,True
+GLm,3.01.08.617,Glaciolacustrine,Glaciolacustrine sediments: subaqueous moraine,#8c6395,False,,,True
+GLh,3.01.08.635,Glaciolacustrine,Glaciolacustrine sediments: hummocky,#bc8cbf,False,,,True
+GLb,3.01.08.647,Glaciolacustrine,Glaciolacustrine sediments: blanket,#ac6895,False,,,True
+GFh,3.01.07.215,Glaciofluvial,Glaciofluvial sediments: hummocky,#f9ad81,False,, ,True
+GFc,3.01.07.217,Glaciofluvial,Glaciofluvial sediments: ice-contact,#f7915a,False,,,True
+GFk,3.01.07.219,Glaciofluvial,Glaciofluvial sediments: kame terrace,#f47434,False,,,True
+GFr,3.01.07.229,Glaciofluvial,Glaciofluvial sediments: esker,#f79034,False,,,True
+GFv,3.01.07.223,Glaciofluvial,Glaciofluvial sediments: veneer,#fed7b2,False,,,True
+GFb,3.01.07.247,Glaciofluvial,Glaciofluvial sediments: blanket,#ffd167,False,,,True
+GF,3.01.07.235,Glaciofluvial,Glaciofluvial sediments: undifferentiated,#fecf8c,False,,,True
+Tg,3.01.10.357,Till,Glacial sediments: rock-glacierized moraine,#9dce77,False,,,True
+GFf1,3.01.07.225,Glaciofluvial,Glaciofluvial sediments: outwash-fan,#fcbe87,False,GFf,"GFf1 - subaerial, GFf2 - subaqueous ",False
+Ts1,3.01.10.387,Till,Glacial sediments: streamlined till,#80c679,False,Ts,Ts1 - carbonate/calcareous,False
+Tx,3.01.10.057,Till,Glacial sediments: weathered till,#8d7c62,False,,Tx1 - carbonate/calcareous,True
+Tv,3.01.10.355,Till,Glacial sediments: veneer,#b9db9d,False,,Tv1 - carbonate/calcareous,True
+Tb,3.01.10.359,Till,Glacial sediments: blanket,#85c553,False,,Tb1 - carbonate/calcareous,True
+T,3.01.10.373,Till,Glacial sediments: undifferentiated,#c8ddbd,False,,,True
+Tp1,3.01.10.439,Till,Glacial sediments: till plain,#28784f,False,Tp,Tp1 - carbonate/calcareous,False
+Wv1,3.01.11.175,Weathered bedrock or regolith,Weathered bedrock or regolith: veneer,#db918b,False,Wv,Wv1 - carbonate/calcareous,False
+R,3.01.13.185,Bedrock,Bedrock: undifferentiated,#f6989e,False,,,True
+R3,3.01.13.183,Bedrock,Bedrock: metamorphic,#fabfbe,False,R,,True
+R2,3.01.13.187,Bedrock,Bedrock: igneous,#f27180,False,R,,True
+R1,3.01.13.192,Bedrock,Bedrock: sedimentary,#fcd3c9,False,R,,True
+W1,3.01.11.177,Weathered bedrock or regolith,Weathered bedrock or regolith: undifferentiated,#ce6c6c,False,W,W1 - carbonate/calcareous,False
+Vpy,3.01.16.705,Volcanic,Volcanic deposits: pyroclastic sediments,#c08c9c,False,,,True
+W,3.01.11.177,Weathered bedrock or regolith,Weathered bedrock or regolith: undifferentiated,#ce6c6c,False,,W1 - carbonate/calcareous,True
+Wb1,3.01.11.169,Weathered bedrock or regolith,Weathered bedrock or regolith: blanket,#da4034,False,Wb,Wb1 - carbonate/calcareous,False
+Wb,3.01.11.169,Weathered bedrock or regolith,Weathered bedrock or regolith: blanket,#da4034,False,,Wb1 - carbonate/calcareous,True
+Tb1,3.01.10.359,Till,Glacial sediments: blanket,#85c553,False,Tb,Tb1 - carbonate/calcareous,False
+Tv1,3.01.10.355,Till,Glacial sediments: veneer,#b9db9d,False,Tv,Tv1 - carbonate/calcareous,False
+Tx1,3.01.10.057,Till,Glacial sediments: weathered till,#8d7c62,False,Tx,Tx1 - carbonate/calcareous,False
+Tr1,3.01.10.385,Till,"Glacial sediments: ridged till, moraine",#a2d49d,False,Tr,Tr1 - carbonate/calcareous,False
+U,3.01.12.082,Undifferentiated,Undifferentiated deposits: undifferentiated,#d8c6c0,False,,,True
+V,3.01.16.707,Volcanic,Volcanic deposits: undifferentiated,#ae6882,False,,,True
+Tm1,3.01.10.377,Till,Glacial sediments: moraine complex,#84bb76,False,Tm,Tm1 - carbonate/calcareous,False
+Th1,3.01.10.375,Till,Glacial sediments: hummocky till,#a3ca99,False,Th,Th1 - carbonate/calcareous,False
+Wv,3.01.11.175,Weathered bedrock or regolith,Weathered bedrock or regolith: veneer,#db918b,False,,Wv1 - carbonate/calcareous,True
+Tp,3.01.10.439,Till,Glacial sediments: till plain,#28784f,False,,Tp1 - carbonate/calcareous,True
+Ts,3.01.10.387,Till,Glacial sediments: streamlined till,#80c679,False,,Ts1 - carbonate/calcareous,True
+Tr,3.01.10.385,Till,"Glacial sediments: ridged till, moraine",#a2d49d,False,,Tr1 - carbonate/calcareous,True
+Tm,3.01.10.377,Till,Glacial sediments: moraine complex,#84bb76,False,,Tm1 - carbonate/calcareous,True
+Th,3.01.10.375,Till,Glacial sediments: hummocky till,#a3ca99,False,,Th1 - carbonate/calcareous,True
+GFf,3.01.07.225,Glaciofluvial,Glaciofluvial sediments: outwash-fan,#fcbe87,False,,"GFf1 - subaerial, GFf2 - subaqueous ",True
+GFt,3.01.07.237,Glaciofluvial,Glaciofluvial sediments: terraced,#fdbd63,False,, ,True
+GFp,3.01.07.249,Glaciofluvial,Glaciofluvial sediments: outwash plain,#fec830,False,,,True
+GL,3.01.08.643,Glaciolacustrine,Glaciolacustrine sediments: undifferentiated,#d5b5c9,False,,,True
+GLv,3.01.08.642,Glaciolacustrine,Glaciolacustrine sediments: veneer,#e1cbda,False,,,True
+GLo,3.01.08.637,Glaciolacustrine,Glaciolacustrine sediments: offshore,#a967aa,False,,,True
+GLd,3.01.08.613,Glaciolacustrine,Glaciolacustrine sediments: deltaic,#c5b0c9,False,,,True
+GLr,3.01.08.645,Glaciolacustrine,Glaciolacustrine sediments: beach,#bf8cad,False,,,True
+GM,3.01.09.515,Glaciomarine,Glaciomarine sediments: undifferentiated,#77bbe7,False,,,True
+GMb,3.01.09.485,Glaciomarine,Glaciomarine sediments: blanket,#7dbad1,False,,,True
+GMd,3.01.09.525,Glaciomarine,Glaciomarine sediments: deltaic,#82a7c4,False,,,True
+GMv,3.01.09.483,Glaciomarine,Glaciomarine sediments: veneer,#afd2e1,False,,,True
+GMr,3.01.09.487,Glaciomarine,Glaciomarine sediments: beach,#3ba5c1,False,,,True
+Mv,3.01.06.502,Marine,Marine sediments: veneer,#c7ebfc,False,,,True
+Mo,3.01.06.509,Marine,Marine sediments: offshore,#00b3f0,False,,,True
+Mn,3.01.06.493,Marine,Marine sediments: littoral and nearshore,#ade0ea,False,,,True
+Md,3.01.06.507,Marine,Marine sediments: deltaic,#16c0f3,False,,,True
+Mr,3.01.06.497,Marine,Marine sediments: beach,#1bbed2,False,,,True
+Mt,3.01.06.495,Marine,Marine sediments: terraced,#75cedf,False,,,True
+L,3.01.05.583,Lacustrine,Lacustrine sediments: undifferentiated,#afacd5,False,,,True
+Lb,3.01.05.575,Lacustrine,Lacustrine sediments: blanket,#8493ca,False,,,True
+Ld,3.01.05.585,Lacustrine,Lacustrine sediments: deltaic,#8882bd,False,,,True
+Lr,3.01.05.582,Lacustrine,Lacustrine sediments: beach,#c7c5e2,False,,,True
+Ab,3.01.04.267,Alluvial,Alluvial sediments: blanket,#fff56c,False,,,True
+Av,3.01.04.252,Alluvial,Alluvial sediments: veneer,#fff8d4,False,,,True
+Af,3.01.04.257,Alluvial,Alluvial sediments: fan,#ffe56b,False,,,True
+Ap,3.01.04.265,Alluvial,Alluvial sediments: floodplain,#fff799,False,,,True
+C,3.01.01.152,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: undifferentiated,#f0cfc0,False,,,True
+Cb,3.01.01.095,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: blanket,#c28b7b,False,,,True
+Cv,3.01.01.092,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: veneer,#e3cac0,False,,,True
+Cz1,3.01.01.155,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: landslide,#dc917a,False,Cz,"Cz1 Cz5 - - avalanche, translational Cz2 landslide - mud flow, Cz3 - retrogressive thaw flow, Cz4 - rotational landslide, ",False
+Cz5,,Colluvial and mass-wasting,"Cz1 - avalanche, Cz2 - mud flow, Cz3 - retrogressive thaw flow, Cz4 - rotational landslide,",#dc917a,False,Cz,"Cz1 Cz5 - - avalanche, translational Cz2 landslide - mud flow, Cz3 - retrogressive thaw flow, Cz4 - rotational landslide,",False
+Cg,3.01.01.139,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: rock-glacier ,#c86e3b,False,,,True
+Cz,3.01.01.155,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: landslide,#dc917a,False,,"Cz1 Cz5 - - avalanche, translational Cz2 landslide - mud flow, Cz3 - retrogressive thaw flow, Cz4 - rotational landslide, ",True
+Ca1,3.01.01.097,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: apron or talus scree,#b06859,False,Ca,"Ca1 - stratified, Ca2 - unstratified",False
+Ca,3.01.01.097,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: apron or talus scree,#b06859,False,,"Ca1 - stratified, Ca2 - unstratified",True
+Cf,3.01.01.107,Colluvial and mass-wasting,Colluvial and Mass-wasting deposits: fan,#af8260,False,,,True
+E,3.01.03.297,Eolian,Eolian sediments: undifferentiated,#d6c36b,False,,,True
+Ev,3.01.03.292,Eolian,Eolian sediments: veneer,#f2ecd0,False,,,True
+Er,3.01.03.299,Eolian,Eolian sediments: dunes,#ceb841,False,,,True
+Ov,3.01.02.023,Organic,Organic deposits: veneer,#b5abb3,False,,,True
+I,3.01.15.002,Glacier ice or snowpack,Glacier Ice or Snowpack: Glacier-icefield-icecap,#ffffff,True,,,True
+Isn,3.01.15.001,Glacier ice or snowpack,Glacier Ice or Snowpack: snowpacks,#ffffff,True,,,True
