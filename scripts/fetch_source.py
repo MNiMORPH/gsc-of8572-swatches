@@ -29,7 +29,7 @@ SOURCE_DIR = os.path.join(os.path.dirname(HERE), "source")
 
 # Item landing page (DSpace handle). The zip is the item's primary bitstream.
 HANDLE_PAGE = "https://ostrnrcan-dostrncan.canada.ca/handle/1845/138182"
-UA = "Mozilla/5.0 (X11; Linux x86_64) geolmap-gsc-of8572/fetch"
+UA = "Mozilla/5.0 (X11; Linux x86_64) gsc-of8572-swatches/fetch"
 
 
 def _get(url, binary=False):

@@ -1,4 +1,4 @@
-# geolmap-gsc-of8572
+# gsc-of8572-swatches
 
 **Open, portable geological map swatches converted from the Geological Survey
 of Canada's *Cartographic symbol standard for geological map production*
