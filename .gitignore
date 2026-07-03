@@ -1,0 +1,15 @@
+# Source material re-fetched by scripts/fetch_source.py from GEOSCAN.
+# Not redistributed here: the upstream package, the ESRI .style DB, and the
+# four GSC TrueType fonts are Crown-copyright originals. We ship only the
+# derived open swatches (see ATTRIBUTION.md).
+source/
+
+# Intermediate render artifacts
+*.pyc
+__pycache__/
+/tmp_render/
+*.tmp.svg
+
+# Large working rasters (regenerate from source/ as needed)
+*_chart-*.png
+surf*-*.png
